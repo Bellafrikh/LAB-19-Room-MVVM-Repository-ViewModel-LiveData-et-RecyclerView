@@ -1,4 +1,6 @@
-# Room MVVM Demo - Journal de Pensees
+# LAB 19 : Room, MVVM, Repository, ViewModel, LiveData et RecyclerView
+**Auteur :** Zaynab Bellafrikh (4IIR-G2)  
+**Institution :** EMSI - École Marocaine des Sciences de l'Ingénieur
 
 Ce projet est une application Android de demonstration illustrant la mise en oeuvre de l'architecture MVVM (Model-View-ViewModel) associee a la bibliothèque Room pour la gestion d'une base de donnees locale SQLite.
 
@@ -44,3 +46,8 @@ L'application suit le patron d'architecture MVVM :
 - Android Studio Koala ou version superieure.
 - SDK Android 36 (Compile SDK) / SDK 24 minimum.
 - Gradle 8.x.
+
+
+
+https://github.com/user-attachments/assets/0f5d496b-ccdf-41d7-9f4a-c7ce40f6b780
+
